@@ -1,0 +1,634 @@
+{
+ "sp_inside_candidates": {
+  "fattree4": {
+   "yen": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   }
+  },
+  "abilene": {
+   "yen": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   },
+   "div": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   }
+  },
+  "geant2009": {
+   "yen": {
+    "sp_inside_pct": 98.8,
+    "pairs_outside": 32
+   },
+   "div": {
+    "sp_inside_pct": 98.4,
+    "pairs_outside": 46
+   }
+  },
+  "geant2010": {
+   "yen": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   },
+   "div": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   }
+  },
+  "geant": {
+   "yen": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   },
+   "div": {
+    "sp_inside_pct": 100.0,
+    "pairs_outside": 0
+   }
+  },
+  "uscarrier": {
+   "yen": {
+    "sp_inside_pct": 99.9,
+    "pairs_outside": 8
+   },
+   "div": {
+    "sp_inside_pct": 93.2,
+    "pairs_outside": 238
+   }
+  },
+  "cogentco": {
+   "yen": {
+    "sp_inside_pct": 98.8,
+    "pairs_outside": 45
+   },
+   "div": {
+    "sp_inside_pct": 91.0,
+    "pairs_outside": 289
+   }
+  },
+  "testbed_fattree_k3": {
+   "sp_outside_pct": 25.0
+  }
+ },
+ "u_div_divbc": {
+  "abilene": {
+   "yen": {
+    "u_hub": 0.286,
+    "u_max": 0.313,
+    "argmax_is_hub": false
+   },
+   "div": {
+    "u_hub": 0.232,
+    "u_max": 0.309,
+    "argmax_is_hub": false
+   },
+   "divbc": {
+    "u_hub": 0.232,
+    "u_max": 0.309,
+    "argmax_is_hub": false
+   }
+  },
+  "geant2009": {
+   "yen": {
+    "u_hub": 0.45,
+    "u_max": 0.45,
+    "argmax_is_hub": true
+   },
+   "div": {
+    "u_hub": 0.193,
+    "u_max": 0.255,
+    "argmax_is_hub": false
+   },
+   "divbc": {
+    "u_hub": 0.193,
+    "u_max": 0.255,
+    "argmax_is_hub": false
+   }
+  },
+  "geant2010": {
+   "yen": {
+    "u_hub": 0.488,
+    "u_max": 0.488,
+    "argmax_is_hub": true
+   },
+   "div": {
+    "u_hub": 0.253,
+    "u_max": 0.253,
+    "argmax_is_hub": true
+   },
+   "divbc": {
+    "u_hub": 0.253,
+    "u_max": 0.253,
+    "argmax_is_hub": true
+   }
+  },
+  "geant": {
+   "yen": {
+    "u_hub": 0.489,
+    "u_max": 0.489,
+    "argmax_is_hub": true
+   },
+   "div": {
+    "u_hub": 0.196,
+    "u_max": 0.196,
+    "argmax_is_hub": true
+   },
+   "divbc": {
+    "u_hub": 0.196,
+    "u_max": 0.196,
+    "argmax_is_hub": true
+   }
+  },
+  "uscarrier": {
+   "yen": {
+    "u_hub": 0.47,
+    "u_max": 0.47,
+    "argmax_is_hub": true
+   },
+   "div": {
+    "u_hub": 0.029,
+    "u_max": 0.282,
+    "argmax_is_hub": false
+   },
+   "divbc": {
+    "u_hub": 0.029,
+    "u_max": 0.282,
+    "argmax_is_hub": false
+   }
+  },
+  "cogentco": {
+   "yen": {
+    "u_hub": 0.319,
+    "u_max": 0.319,
+    "argmax_is_hub": true
+   },
+   "div": {
+    "u_hub": 0.104,
+    "u_max": 0.145,
+    "argmax_is_hub": false
+   },
+   "divbc": {
+    "u_hub": 0.104,
+    "u_max": 0.145,
+    "argmax_is_hub": false
+   }
+  }
+ },
+ "div_vs_divbc": {
+  "abilene": {
+   "pairs_differ": 0,
+   "pairs": 110,
+   "demand_differ_pct": 0.0
+  },
+  "geant2009": {
+   "pairs_differ": 2,
+   "pairs": 1122,
+   "demand_differ_pct": 0.1
+  },
+  "geant2010": {
+   "pairs_differ": 2,
+   "pairs": 1332,
+   "demand_differ_pct": 0.0
+  },
+  "geant": {
+   "pairs_differ": 11,
+   "pairs": 1556,
+   "demand_differ_pct": 0.2
+  },
+  "uscarrier": {
+   "pairs_differ": 180,
+   "pairs": 1500,
+   "demand_differ_pct": 12.4
+  },
+  "cogentco": {
+   "pairs_differ": 19,
+   "pairs": 1500,
+   "demand_differ_pct": 0.8
+  }
+ },
+ "u_two_switches_abilene": {
+  "single": {
+   "0": 0.1241,
+   "1": 0.1747,
+   "2": 0.1168,
+   "3": 0.1828,
+   "4": 0.1424,
+   "5": 0.17,
+   "6": 0.3132,
+   "7": 0.2865,
+   "8": 0.1862,
+   "9": 0.1373,
+   "10": 0.2991
+  },
+  "hub": "7",
+  "u_argmax": "6",
+  "pairs_with_hub": {
+   "6": 0.5111,
+   "8": 0.7333,
+   "10": 0.5248
+  },
+  "pairs_with_u_argmax": {
+   "3": 0.4573,
+   "4": 0.5608,
+   "7": 0.5111
+  },
+  "names": {
+   "0": "0_New_York",
+   "1": "1_Chicago",
+   "2": "2_Washington_DC",
+   "3": "3_Seattle",
+   "4": "4_Sunnyvale",
+   "5": "5_Los_Angeles",
+   "6": "6_Denver",
+   "7": "7_Kansas_City",
+   "8": "8_Houston",
+   "9": "9_Atlanta",
+   "10": "10_Indianapolis"
+  }
+ },
+ "detour": {
+  "fattree4": {
+   "hub_by_sp_load": [
+    [
+     "16",
+     4
+    ],
+    [
+     "18",
+     2
+    ],
+    [
+     "9",
+     2
+    ]
+   ],
+   "hub_by_attacker": "16",
+   "u_pairs": {
+    "8-16": 0.0,
+    "16-12": 0.0,
+    "14-10": 0.0,
+    "9-19": 0.0,
+    "18-11": 0.0,
+    "16-19": 0.0,
+    "18-9": 0.0,
+    "9-18": 0.0,
+    "6-10": 0.25,
+    "9-10": 0.1667,
+    "12-10": 0.0,
+    "5-19": 0.25,
+    "16-8": 0.0,
+    "18-13": 0.0,
+    "3-16": 0.25,
+    "16-10": 0.0,
+    "1-13": 0.25,
+    "6-7": 0.5,
+    "2-11": 0.25,
+    "19-13": 0.0,
+    "10-1": 0.25,
+    "9-12": 0.1667,
+    "13-19": 0.0,
+    "3-13": 0.25,
+    "1-11": 0.25,
+    "19-6": 0.25,
+    "19-10": 0.0,
+    "11-13": 0.0,
+    "18-15": 0.0,
+    "17-14": 0.0,
+    "14-4": 0.25,
+    "15-13": 0.0,
+    "14-12": 0.0,
+    "11-9": 0.0,
+    "19-17": 0.0,
+    "15-19": 0.0,
+    "13-18": 0.0,
+    "6-1": 0.4583,
+    "14-16": 0.0,
+    "16-13": 0.0,
+    "16-14": 0.0,
+    "12-16": 0.0,
+    "19-11": 0.0,
+    "19-15": 0.0,
+    "15-5": 0.25,
+    "15-18": 0.0,
+    "13-9": 0.0,
+    "19-5": 0.25,
+    "17-12": 0.0,
+    "6-17": 0.25,
+    "10-17": 0.0,
+    "17-18": 0.0,
+    "12-14": 0.0,
+    "18-0": 0.25,
+    "16-4": 0.25,
+    "8-1": 0.25,
+    "15-4": 0.25,
+    "3-17": 0.25,
+    "10-14": 0.0,
+    "6-2": 0.4583,
+    "5-0": 0.4583,
+    "7-2": 0.4583,
+    "4-13": 0.25,
+    "3-11": 0.25,
+    "3-5": 0.4583,
+    "14-13": 0.1667,
+    "17-8": 0.0,
+    "9-13": 0.0,
+    "9-15": 0.0,
+    "1-8": 0.25,
+    "3-19": 0.25
+   },
+   "pairs_seen": {
+    "9-19": 12,
+    "19-13": 10,
+    "16-12": 9,
+    "18-9": 7,
+    "18-13": 6,
+    "18-11": 5,
+    "16-8": 5,
+    "5-19": 4
+   },
+   "lost_share_sp_hub_full": 0.3438,
+   "lost_share_spr_hub_full": 0.0,
+   "second_targets_spr": {
+    "18": {
+     "B": 127.7,
+     "B_sp_given_hub": 109.9,
+     "B_spr_given_hub": 215.6
+    },
+    "16": {
+     "B": 122.7,
+     "B_sp_given_hub": 100.7,
+     "B_spr_given_hub": 261.8
+    },
+    "8": {
+     "B": 116.5,
+     "B_sp_given_hub": 76.9,
+     "B_spr_given_hub": 149.4
+    }
+   }
+  },
+  "abilene": {
+   "hub_by_sp_load": [
+    [
+     "7",
+     10
+    ]
+   ],
+   "hub_by_attacker": "7",
+   "u_pairs": {
+    "7-10": 0.5248,
+    "7-6": 0.5111,
+    "7-8": 0.7333,
+    "8-10": 0.7024,
+    "8-9": 0.3079,
+    "8-6": 0.7232,
+    "8-4": 0.4421,
+    "10-8": 0.7024,
+    "8-7": 0.7333
+   },
+   "pairs_seen": {
+    "7-10": 74,
+    "7-6": 48,
+    "7-8": 26,
+    "8-10": 5,
+    "8-6": 2,
+    "8-7": 2,
+    "8-9": 1,
+    "8-4": 1
+   },
+   "lost_share_sp_hub_full": 0.5666,
+   "lost_share_spr_hub_full": 0.2865,
+   "second_targets_spr": {
+    "8": {
+     "B": 302.5,
+     "B_sp_given_hub": 146.5,
+     "B_spr_given_hub": 392.7
+    },
+    "5": {
+     "B": 198.5,
+     "B_sp_given_hub": 156.6,
+     "B_spr_given_hub": 382.1
+    },
+    "9": {
+     "B": 240.9,
+     "B_sp_given_hub": 164.9,
+     "B_spr_given_hub": 378.9
+    }
+   }
+  },
+  "geant": {
+   "hub_by_sp_load": [
+    [
+     "4",
+     10
+    ]
+   ],
+   "hub_by_attacker": "4",
+   "u_pairs": {
+    "4-29": 0.5803
+   },
+   "pairs_seen": {
+    "4-29": 160
+   },
+   "lost_share_sp_hub_full": 0.5926,
+   "lost_share_spr_hub_full": 0.4895,
+   "second_targets_spr": {
+    "9": {
+     "B": 179.0,
+     "B_sp_given_hub": 142.0,
+     "B_spr_given_hub": 171.8
+    },
+    "12": {
+     "B": 226.0,
+     "B_sp_given_hub": 140.2,
+     "B_spr_given_hub": 160.9
+    },
+    "25": {
+     "B": 203.1,
+     "B_sp_given_hub": 131.5,
+     "B_spr_given_hub": 152.3
+    }
+   }
+  }
+ },
+ "worst_pairs": {
+  "fattree4": {
+   "yen": {
+    "u_single_max": 0.25,
+    "single": "0",
+    "u_pair_max": 0.5,
+    "pair": [
+     "0",
+     "1"
+    ]
+   }
+  },
+  "abilene": {
+   "yen": {
+    "u_single_max": 0.3132,
+    "single": "6",
+    "u_pair_max": 0.7333,
+    "pair": [
+     "7",
+     "8"
+    ],
+    "pair_names": [
+     "7_Kansas_City",
+     "8_Houston"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.3089,
+    "single": "6",
+    "u_pair_max": 0.7333,
+    "pair": [
+     "7",
+     "8"
+    ],
+    "pair_names": [
+     "7_Kansas_City",
+     "8_Houston"
+    ]
+   }
+  },
+  "geant2009": {
+   "yen": {
+    "u_single_max": 0.4495,
+    "single": "4",
+    "u_pair_max": 0.6875,
+    "pair": [
+     "4",
+     "9"
+    ],
+    "pair_names": [
+     "4_DE",
+     "9_IT"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.2548,
+    "single": "2",
+    "u_pair_max": 0.559,
+    "pair": [
+     "4",
+     "7"
+    ],
+    "pair_names": [
+     "4_DE",
+     "7_FR"
+    ]
+   }
+  },
+  "geant2010": {
+   "yen": {
+    "u_single_max": 0.4881,
+    "single": "4",
+    "u_pair_max": 0.668,
+    "pair": [
+     "4",
+     "9"
+    ],
+    "pair_names": [
+     "4_DE",
+     "9_IT"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.253,
+    "single": "4",
+    "u_pair_max": 0.5121,
+    "pair": [
+     "4",
+     "9"
+    ],
+    "pair_names": [
+     "4_DE",
+     "9_IT"
+    ]
+   }
+  },
+  "geant": {
+   "yen": {
+    "u_single_max": 0.4895,
+    "single": "4",
+    "u_pair_max": 0.685,
+    "pair": [
+     "4",
+     "9"
+    ],
+    "pair_names": [
+     "4_DE",
+     "9_IT"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.1957,
+    "single": "4",
+    "u_pair_max": 0.4776,
+    "pair": [
+     "4",
+     "9"
+    ],
+    "pair_names": [
+     "4_DE",
+     "9_IT"
+    ]
+   }
+  },
+  "uscarrier": {
+   "yen": {
+    "u_single_max": 0.4695,
+    "single": "7",
+    "u_pair_max": 0.6,
+    "pair": [
+     "30",
+     "7"
+    ],
+    "pair_names": [
+     "7_Columbia",
+     "30_Greensboro"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.2821,
+    "single": "77",
+    "u_pair_max": 0.5531,
+    "pair": [
+     "133",
+     "77"
+    ],
+    "pair_names": [
+     "77_Atlanta",
+     "133_Savannah"
+    ]
+   }
+  },
+  "cogentco": {
+   "yen": {
+    "u_single_max": 0.319,
+    "single": "183",
+    "u_pair_max": 0.5907,
+    "pair": [
+     "183",
+     "77"
+    ],
+    "pair_names": [
+     "77_Frankfurt",
+     "183_Paris"
+    ]
+   },
+   "div": {
+    "u_single_max": 0.1455,
+    "single": "8",
+    "u_pair_max": 0.5069,
+    "pair": [
+     "183",
+     "77"
+    ],
+    "pair_names": [
+     "77_Frankfurt",
+     "183_Paris"
+    ]
+   }
+  }
+ }
+}

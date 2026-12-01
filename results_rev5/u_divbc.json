@@ -1,0 +1,104 @@
+{
+ "abilene": {
+  "yen": {
+   "u_hub": 0.286,
+   "u_max": 0.313,
+   "argmax_is_hub": false
+  },
+  "div": {
+   "u_hub": 0.232,
+   "u_max": 0.309,
+   "argmax_is_hub": false
+  },
+  "divbc": {
+   "u_hub": 0.232,
+   "u_max": 0.309,
+   "argmax_is_hub": false
+  }
+ },
+ "geant2009": {
+  "yen": {
+   "u_hub": 0.45,
+   "u_max": 0.45,
+   "argmax_is_hub": true
+  },
+  "div": {
+   "u_hub": 0.193,
+   "u_max": 0.255,
+   "argmax_is_hub": false
+  },
+  "divbc": {
+   "u_hub": 0.193,
+   "u_max": 0.255,
+   "argmax_is_hub": false
+  }
+ },
+ "geant2010": {
+  "yen": {
+   "u_hub": 0.488,
+   "u_max": 0.488,
+   "argmax_is_hub": true
+  },
+  "div": {
+   "u_hub": 0.253,
+   "u_max": 0.253,
+   "argmax_is_hub": true
+  },
+  "divbc": {
+   "u_hub": 0.253,
+   "u_max": 0.253,
+   "argmax_is_hub": true
+  }
+ },
+ "geant": {
+  "yen": {
+   "u_hub": 0.489,
+   "u_max": 0.489,
+   "argmax_is_hub": true
+  },
+  "div": {
+   "u_hub": 0.196,
+   "u_max": 0.196,
+   "argmax_is_hub": true
+  },
+  "divbc": {
+   "u_hub": 0.196,
+   "u_max": 0.196,
+   "argmax_is_hub": true
+  }
+ },
+ "uscarrier": {
+  "yen": {
+   "u_hub": 0.47,
+   "u_max": 0.47,
+   "argmax_is_hub": true
+  },
+  "div": {
+   "u_hub": 0.029,
+   "u_max": 0.282,
+   "argmax_is_hub": false
+  },
+  "divbc": {
+   "u_hub": 0.029,
+   "u_max": 0.282,
+   "argmax_is_hub": false
+  }
+ },
+ "cogentco": {
+  "yen": {
+   "u_hub": 0.319,
+   "u_max": 0.319,
+   "argmax_is_hub": true
+  },
+  "div": {
+   "u_hub": 0.104,
+   "u_max": 0.145,
+   "argmax_is_hub": false
+  },
+  "divbc": {
+   "u_hub": 0.104,
+   "u_max": 0.145,
+   "argmax_is_hub": false
+  }
+ }
+}
